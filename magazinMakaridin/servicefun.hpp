@@ -5,9 +5,12 @@
 #include <string>
 #include <Windows.h>
 #include<iomanip>
+#include<cwctype>
+
+
 void Getline(std::wstring& str);
 bool IsNumber(const std::wstring& str);
-
+bool IsNotSame(const std::wstring& str, std::wstring* nameArr, size_t arrSize);
 
 
 __forceinline void Err()
@@ -23,6 +26,20 @@ void FillArray(ArrType* dynamicArr, ArrType* staticArr, size_t commonSize)
 	{
 		dynamicArr[i] = staticArr[i];
 	}
+}
+
+
+template <class ArrType>
+void ArrPushBack(ArrType*& arr, size_t arrSize)
+{
+	arrSize++;
+	ArrType* temp = new ArrType[arrSize]{};
+	for (size_t i = 0; i < arrSize - 1; i++)
+	{
+		temp[i] = arr[i];
+	}
+	std::swap(arr, temp);
+	delete[]temp;
 }
 
 #endif // !_SERVICEFUN_HPP_
