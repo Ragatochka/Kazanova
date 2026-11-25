@@ -1,7 +1,8 @@
 #ifndef _STOREG_HPP_
 #define _STOREG_HPP_
 
-#include "servicefun.hpp"
+#include "accounts.hpp"
+
 
 extern size_t sizeSt;
 extern size_t* idArr;
@@ -25,5 +26,8 @@ void RemoveProduct();
 void ChangePrice();
 void ChangeStorage();
 void AddNewProduct();
+void ChangeProductName();
+void DeleteProduct();
+void ChangeStorgeLimits();
 
 #endif // !_STOREG_HPP_

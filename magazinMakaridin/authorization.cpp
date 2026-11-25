@@ -109,7 +109,7 @@ void GoodBoyMenu()
 		}
 		else if (choose == L"6")
 		{
-			AddNewProduct();
+			ChangeStorage();
 		}
 		else if (choose == L"7")
 		{
