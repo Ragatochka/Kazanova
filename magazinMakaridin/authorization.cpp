@@ -4,6 +4,8 @@ void Start()
 {
 	while (true)
 	{
+		srand(time(NULL));
+
 		if (Login())
 		{
 			if (currentStatus == L"GoodBoy")

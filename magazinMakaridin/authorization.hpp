@@ -3,6 +3,7 @@
 
 
 #include "storeg.hpp"
+#include "selings.hpp"
 
 void Start();
 bool Login();

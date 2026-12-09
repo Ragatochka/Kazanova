@@ -29,11 +29,12 @@ void ChangeAccounts();
 void CreateNewAccount();
 void ShowUsers(int mode = 0);
 void ChangePass();
-
+void ChangeStatus();
+void DeleteAccount();
 
 void CreateSet();
 bool Checklogin(const std::wstring& login);
-bool ChekPass(const std::wstring& pass);
+bool CheckPass(const std::wstring& pass);
 
 
 #endif // !_ACCOUNTS_HPP_
