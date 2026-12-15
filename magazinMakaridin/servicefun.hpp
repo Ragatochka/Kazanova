@@ -10,27 +10,10 @@
 
 void Getline(std::wstring& str);
 bool IsNumber(const std::wstring& str);
-bool IsNotSame(const std::wstring& str, std::wstring* nameArr, size_t arrSize)
-{
-	for (size_t i = 0; i < arrSize; i++)
-	{
-		if (nameArr[i] == str)
-		{
-			return false;
-		}
-	}
-}
-int IsNotSame(const int& id, size_t* idArr, size_t arrSize)
-{
-	for (size_t i = 0; i < arrSize; i++)
-	{
-		if (idArr[i] == id)
-		{
-			return i;
-		}
-	}
-	return -1;
-}
+bool IsNotSame(const std::wstring& str, std::wstring* nameArr, size_t arrSize);
+
+int IsNotSame(const int& id, size_t* idArr, size_t arrSize);
+
 
 
 __forceinline void Err()

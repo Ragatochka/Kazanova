@@ -16,5 +16,10 @@ extern double noncashIncome;
 extern double cashBox;
 
 void Selling(); 
+void PrintCheck(double& totalSum); 
+void DeleteCheck();
+void ShowIncome();
+
+
 
 #endif // !_SELINGS_HPP_

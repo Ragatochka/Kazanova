@@ -91,7 +91,7 @@ void GoodBoyMenu()
 
 		if (choose == L"1")
 		{
-
+			Selling();
 		}
 		else if (choose == L"2")
 		{
@@ -111,7 +111,7 @@ void GoodBoyMenu()
 		}
 		else if (choose == L"6")
 		{
-			ChangeStorage();
+			ChangeStorage(); system("pause");
 		}
 		else if (choose == L"7")
 		{
